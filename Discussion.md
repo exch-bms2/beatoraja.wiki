@@ -37,6 +37,7 @@
 ### 判定について
 
 * 9keyのみ 某本家様が譜面によってさまざまな判定があるのでそれを参考にRANKによって妥当な判定を導入できると嬉しい
+  * 全判定共通 BAD±183ms　空BAD-500ms
   * #RANK 4 VERYEASY COOL±25ms GREAT±50ms GOOD±117ms
   * #RANK 3 EASY COOL±17ms GREAT±50ms GOOD±117ms
   * #RANK 2 NORMAL COOL±17ms GREAT±33ms GOOD±117ms
