@@ -33,7 +33,17 @@
 
 * ハイスピの1段階の変化幅が大きすぎるように感じるので、できればLR2のように指定可能にしたい。ハイスピ固定にしているとdurationがゲーム内でうまく変えられなくて困ることが多いので改善したい。選曲画面で設定できるだけでも大分使いやすくなるかも。
 * 自動皿アシストはあった方がいいかと思います。特にDOUBLE BATTLEがあるので。アシストオプション画面は7個埋まってしまっていますが…
-  
+
+### 判定について
+
+* 9keyのみ 某本家様が譜面によってさまざまな判定があるのでそれを参考にRANKによって妥当な判定を導入したい
+  * RANK 4 VERYEASY COOL±25ms GREAT±50ms GOOD±117ms
+  * RANK 3 EASY COOL±17ms GREAT±50ms GOOD±117ms
+  * RANK 2 NORMAL COOL±17ms GREAT±33ms GOOD±117ms
+  * RANK 1 HARD COOL±17ms GREAT±33ms GOOD±83ms
+  *　RANK 0 VERYHARD COOL±17ms GREAT±25ms GOOD±83ms
+  * 詳細はこちらの判定について参照 https://docs.google.com/spreadsheets/d/1nV7S0hYOXbH4JC72DhKiyMfretxOS6rA93gCJXQY3Y8/edit#gid=929866834
+
 ## スキン
 
 ### スキン仕様について
