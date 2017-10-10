@@ -43,7 +43,7 @@
   * #RANK 2 NORMAL COOL±17ms GREAT±33ms GOOD±117ms
   * #RANK 1 HARD COOL±17ms GREAT±33ms GOOD±83ms
   * #RANK 0 VERYHARD COOL±17ms GREAT±25ms GOOD±83ms
-  * 詳細はこちらの判定について参照 https://docs.google.com/spreadsheets/d/1nV7S0hYOXbH4JC72DhKiyMfretxOS6rA93gCJXQY3Y8/edit#gid=929866834
+  * 詳細はこちらの判定について参照 https://drive.google.com/open?id=1EZnZO8IJT3etjaM-CEKViqdFVGzocJzBuusThMsDgZ4
 
 ## スキン
 
