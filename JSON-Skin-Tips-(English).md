@@ -1,6 +1,6 @@
 This page is an incomplete definition for beatoraja json skins, until a proper definition is made.<br>
 I'll edit this page a lot; eventually it will look good I hope.<br>
-I don't speak Japanese but I'll try to use mostly Google Translate-friendly English (after I've made the first draft).
+I don't speak Japanese but I'll try to use mostly Google Translate-friendly English (after I've made the first draft).<br>
 
 <h3>header</h3>
 Skin type, resolution, and some other things are defined here.<br><br>
@@ -27,7 +27,7 @@ custom "op"s are defined here.<br>
 //explain what an "op" is<br>
 //insert example here<br>
 //explain example<br>
-//list all possible options that can be entered in a property definition\n
+//list all possible options that can be entered in a property definition
 
 <h3>filepath</h3>
 //explain what custom file options are for<br>
@@ -39,5 +39,5 @@ custom "op"s are defined here.<br>
 //explain what sources are in skinning<br>
 //insert example here<br>
 //explain example<br>
-//list options you can enter in source definition, mention wildcard ("*.png"), recommend using "words in parenthesis" for "id"a<br>
+//list options you can enter in source definition, mention wildcard ("*.png"), recommend using "words in parenthesis" for "id"s<br>
 
