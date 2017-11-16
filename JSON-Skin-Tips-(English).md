@@ -13,6 +13,7 @@ Skin type, resolution, and some other things are defined here.<br><br>
 "input":500,
 "close":1500,
 "fadeout":1000,<code></pre>
+"type" - What kind of skin it is. 0 is 7k, 1 is 5k, 2 is 14k, 3 is 10k, 4 is 9k, 5 is select, 6 is decide, 7 is result, 15 is course result, 16 is 24k, 17 is 24k double.<br> 
 "name" - Name of the skin that's displayed in skin select.<br>
 "w" and "h" - Width and height of the skin. What resolution monitor the skin was made for. For example Remi-S is 640x480, WMIX is 1280x720 and LITONE5 is 1920x1080.<br>
 "playstart" - Waiting time before the song starts, after the bms is already loaded. This gives the player some time to prepare.
