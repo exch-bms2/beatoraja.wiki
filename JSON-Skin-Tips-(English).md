@@ -5,7 +5,7 @@ I don't speak Japanese but I'll try to use mostly Google Translate-friendly Engl
 <h3>header</h3>
 Skin type, resolution, and some other things are defined here.<br><br>
 
-<pre><code>"type":2,
+<pre><code>"type":0,
 "name":"example",
 "w":1920,
 "h":1080,
@@ -50,10 +50,16 @@ It will also be possible to use them in the "image" section" in the future, but 
 You can put as many things as you want in "property" and as many options as you want in "item". This example has only two but the possibilities are endless. Not really endless: the lowest op you can use is 900 and the highest is 999.<br>
 
 <h3>filepath</h3>
-//explain what custom file options are for<br>
-//insert example here<br>
-//explain example<br>
-//list options you can use in defining custom file options, note things that do and things that do not work<br>
+Custom file options appear in skin select like property options.<br>
+They allow the player to pick from a list of images. It's an easy way to have different optional textures, for example notes or lasers.<br><br>
+<pre><code>"filepath":[
+	{"name":"note", "id":"idlaser", "path":"notes/*.png"},
+	{"name":"laser", "id":"idnote", "path":"laser/*.png"}
+],</code></pre>
+"name" - The name of the setting you see in skin select.<br>
+"id" - The id of the "source" that this option is linked to. You can use numbers for id's but I think it's good to use words in parenthesis. I like to name my id's "idsomething", so that it's easy to recognize anywhere that it's an id and not for example an image. <br>
+"path" - The path of the image file. For "filepath" always use wildcard ( * ), so it will list every file that matches in front of and after the * sign. You can use for example note_*.png, and it will list every file that starts with "note_" and ends with ".png".<br>
+Always put "name" before "id" in "filepath"; Sometimes it doesn't matter but sometimes it crashes when you do it the wrong way around. At least in my experience.<br>
 
 <h3>source</h3>
 //explain what sources are in skinning<br>
