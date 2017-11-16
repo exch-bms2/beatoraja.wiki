@@ -4,6 +4,7 @@ I don't speak Japanese but I'll try to use mostly Google Translate-friendly Engl
 
 <h3>header</h3>
 Skin type, resolution, and some other things are defined here.<br><br>
+
 <pre><code>"type":2,
 "name":"example",
 "w":1920,
@@ -13,6 +14,7 @@ Skin type, resolution, and some other things are defined here.<br><br>
 "input":500,
 "close":1500,
 "fadeout":1000,<code></pre>
+
 "type" - What kind of skin it is. 0 is 7k, 1 is 5k, 2 is 14k, 3 is 10k, 4 is 9k, 5 is select, 6 is decide, 7 is result, 15 is course result, 16 is 24k, 17 is 24k double.<br> 
 "name" - Name of the skin that's displayed in skin select.<br>
 "w" and "h" - Width and height of the skin. What resolution monitor the skin was made for. For example Remi-S is 640x480, WMIX is 1280x720 and LITONE5 is 1920x1080.<br>
@@ -24,16 +26,34 @@ Skin type, resolution, and some other things are defined here.<br><br>
 
 <h3>property</h3>
 custom "op"s are defined here.<br>
-//explain what an "op" is<br>
-//insert example here<br>
-//explain example<br>
-//list all possible options that can be entered in a property definition
+"op" probably stands for "option".<br>
+op's are either true or false.<br>
+Custom op's range from 900 to 999, below and above that are already in use by the game.<br>
+op's are used to determine whether something should or should not be rendered in the "destination" section.<br>
+It will also be possible to use them in the "image" section" in the future, but that's complicated so I'll write about it later.<br><br>
+
+<pre><code>"property":[
+	{"name":"fast/slow", "item":[
+		{"name":"off", "op":901},
+		{"name":"on" , "op":902}
+	]},
+	{"name":"bga", "item":[
+		{"name":"on" , "op":905},
+		{"name":"off", "op":906}
+	]},
+],</code></pre>
+
+"name" - Name of the option that appears in skin select.<br>
+"item" - inside the [] are the things that will appear in the drop down list.<br>
+"name" (inside "item") - what you see in the dropdown list.<br>
+"op" - which op gets set to true when that option is picked; all other op's in "item" are false.<br>
+You can put as many things as you want in "property" and as many options as you want in "item". This example has only two but the possibilities are endless. Not really endless: the lowest op you can use is 900 and the highest is 999.<br>
 
 <h3>filepath</h3>
 //explain what custom file options are for<br>
 //insert example here<br>
 //explain example<br>
-//list options you can use in defining custom file options, note things that do and things that do not work
+//list options you can use in defining custom file options, note things that do and things that do not work<br>
 
 <h3>source</h3>
 //explain what sources are in skinning<br>
