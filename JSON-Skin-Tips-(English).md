@@ -15,7 +15,11 @@ Skin type, resolution, and some other things are defined here.<br><br>
 "fadeout":1000,<code></pre>
 "name" - Name of the skin that's displayed in skin select.<br>
 "w" and "h" - Width and height of the skin. What resolution monitor the skin was made for. For example Remi-S is 640x480, WMIX is 1280x720 and LITONE5 is 1920x1080.<br>
-
+"playstart" - Waiting time before the song starts, after the bms is already loaded. This gives the player some time to prepare.
+"scene" - I don't know, so I use 3600000 because that's what the default skin uses.<br>
+"input" - I don't know, so I use 500 because that's what the default skin uses.<br>
+"close" - Waiting time after quitting out of a song before it actually quits out of the song. Notes keep moving, Keys and lasers work, but judges don't show up during this waiting time.<br>
+"fadeout" - I don't know, so I use 1000 because that's what the default skin uses.<br>
 
 <h3>property</h3>
 custom "op"s are defined here.<br>
