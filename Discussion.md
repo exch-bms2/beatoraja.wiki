@@ -34,11 +34,6 @@
 
 * 9keyのみ 某本家様が譜面によってさまざまな判定があるのでそれを参考にRANKによって妥当な判定を導入できると嬉しい
   * 全判定共通 BAD±183ms　空BAD-500ms
-  * #RANK 4 VERYEASY COOL±25ms GREAT±50ms GOOD±117ms
-  * #RANK 3 EASY COOL±17ms GREAT±50ms GOOD±117ms
-  * #RANK 2 NORMAL COOL±17ms GREAT±33ms GOOD±117ms
-  * #RANK 1 HARD COOL±17ms GREAT±33ms GOOD±83ms
-  * #RANK 0 VERYHARD COOL±17ms GREAT±25ms GOOD±83ms
   * 詳細はこちらの判定について参照 https://docs.google.com/spreadsheets/d/e/2PACX-1vRH5i2t2nJ47chMpV3qel6TL-hzMAqZppqwWYzDVFXuTJEJTrm6LFEXiV5VQh3p1ScbLFyIn7vOn7hY/pubhtml
     * PMSプレイヤー間での議論、意識のすり合わせが必要と思います。
     * そもそもRANKで実現する話かどうか。DEFEXRANK、およびbmsonのjudgerankとの兼ね合いは？
