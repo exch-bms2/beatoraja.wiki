@@ -34,10 +34,15 @@
 
 * 9keyのみ 某本家様が譜面によってさまざまな判定があるのでそれを参考にRANKによって妥当な判定を導入できると嬉しい
   * 全判定共通 BAD±183ms　空BAD-500ms
-  * 詳細はこちらの判定について参照 https://docs.google.com/spreadsheets/d/e/2PACX-1vRH5i2t2nJ47chMpV3qel6TL-hzMAqZppqwWYzDVFXuTJEJTrm6LFEXiV5VQh3p1ScbLFyIn7vOn7hY/pubhtml
     * PMSプレイヤー間での議論、意識のすり合わせが必要と思います。
     * そもそもRANKで実現する話かどうか。DEFEXRANK、およびbmsonのjudgerankとの兼ね合いは？
-
+  * ↑以上の件を踏まえてPMSプレイヤー間で投票を行いました 決定内容です
+    * COOL幅は某本家様に2フレ3フレが混在していることから20msで要望 COOL±20ms GREAT±50ms GOOD±117ms BAD±183ms
+    * DEFEXRANKに対応するためCOOL幅以外を係数で変動させる案で要望 COOL幅は20ms固定 EASYが基準
+    * 別件ですが投票によると9keyのS乱は縦連補正無しがいいようです
+    * 投票ログと数値イメージ https://docs.google.com/spreadsheets/d/e/2PACX-1vRH5i2t2nJ47chMpV3qel6TL-hzMAqZppqwWYzDVFXuTJEJTrm6LFEXiV5VQh3p1ScbLFyIn7vOn7hY/pubhtml
+    * DEFEXRANK対応数値 VERYEASY 133 EASY（基準） 100 NORMAL 70 HARD 50 VERYHARD 33
+    * VERYEASY VERYHARDは某本家様に参考にできる数値が無いので他のBMSプレーヤー本体を参考にしています
 ## スキン
 
 ### スキン仕様について
