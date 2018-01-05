@@ -40,6 +40,7 @@
     * COOL幅は某本家様に2フレ3フレが混在していることから20msで要望 COOL±20ms GREAT±50ms GOOD±117ms BAD±183ms
     * DEFEXRANKに対応するためCOOL幅以外を係数で変動させる案で要望 COOL幅は20ms固定 EASYが基準
     * 別件ですが投票によると9keyのS乱は縦連補正無しがいいようです
+    * また、「BADハマリが起きないようになっている」とのことでしたが現在の仕様だと「BADハマリが起きてしまっている」ようですので BAD後もGOOD以上で押し直し可の仕様にしていただけると助かります
     * 投票ログと数値イメージ https://docs.google.com/spreadsheets/d/e/2PACX-1vRH5i2t2nJ47chMpV3qel6TL-hzMAqZppqwWYzDVFXuTJEJTrm6LFEXiV5VQh3p1ScbLFyIn7vOn7hY/pubhtml
     * DEFEXRANK対応数値 VERYEASY 133 EASY（基準） 100 NORMAL 70 HARD 50 VERYHARD 33
     * VERYEASY VERYHARDは某本家様に参考にできる数値が無いので他のBMSプレーヤー本体を参考にしています
