@@ -68,28 +68,38 @@
     * GOOD用のボムタイマー
       * LR2スキン:「#JUDGETIMER,(判定しきい値)」を記述することでボムタイマー(50-69)が発動する判定を変更。指定した判定以上で動作
 0:PG 1:GR 2:GD 3:BD 4:PR 5:MS
-      * JSONスキン:judgetimerに上記の値を記述
+      * JSONスキン:"judgetimer":(判定しきい値)
     * 見逃しBADの時ポップ君が落ちる演出
-      * LR2スキン:「#DST_NOTE2,(ノートが消える位置のy座標)」
-      * JSONスキン:note.dst2に上記の値を記述
-  * プレイ画面におけるリアルタイムでのノートチャート表示
-  * BARGRAPH版マイベスト/ターゲットEXスコアとの差分
-  * ぽみゅ/みゅにのキャラファイルに対応
-    * フォーマット仕様は？
-      * サンプルキャラデータ(キャラアイコンクリックでDL):http://storyof.namidaame.com/
+      * LR2スキン:#DST_NOTE2,(ノートが消える位置のy座標)
+      * JSONスキン:"note":{dst2:(ノートが消える位置のy座標)}
+  * 0.5.4実装予定(masterには実装済み)
+    * LN時キービームオフ
+      * 透明な画像を用意し、VALUE_JUCGE_xxx(501～509)で設定
+      * VALUE_JUCGE_xxxの値対応 0:判定無しor未設定 1:PG 2:E GR 3:L GR 4:E GD 5:L GD 6:E BD 7:L BD 8:LN時 9:欠番 10:E MS 11:L MS (E=EARLY L=LATE)
+    * リズムに合わせて(4分のタイミングで)ノートが大きくなる演出
+w,hをそれぞれ幅、高さの最大拡大率(%)として
+      * LR2スキン:#DST_NOTE_EXPANSION_RATE,w,h
+      * JSONスキン:"note":{"expansionrate":[w,h]}
+    * 曲終了後からフェードアウトを開始するまでの時間指定
+      * LR2スキン:#FINISHMARGIN,(時間ms)
+      * JSONスキン:"finishmargin":(時間ms)
+    * ぽみゅキャラ(*.chp)
+      * LR2スキン:
+        * #DST_PM_CHARA_1P,x,y,w,h,color,offset,folderpath : プレイ用キャラ定義(判定連動) colorは1で1Pカラー、2で2Pカラーがあれば2Pカラーなければ1Pカラー
+        * #DST_PM_CHARA_2P,x,y,w,h,color,offset,folderpath
+        * #DST_PM_CHARA_ANIMATION,x,y,w,h,color,animationtype,timer,op1,op2,op3,offset,folderpath : プレイ以外用キャラ定義(判定非連動) typeは0:NEUTRAL 1:FEVER 2:GREAT 3:GOOD 4:BAD 5:FEVERWIN 6:WIN 7:LOSE 8:OJAMA 9:DANCE
+        * #SRC_PM_CHARA_IMAGE,color,type,folderpath : キャラの各種画像 SRC_IMAGEのように使う typeは0:キャラ背景 1:名前画像 2:ハリアイ画像(上半身のみ) 3:ハリアイ画像(全体) 4:キャラアイコン
+        * #DST_PM_CHARA_IMAGE : DST_IMAGEと同様の書式
+      * JSONスキン:
+        * "pmchara":[{"id": , "src": , "color": , "type": , "side": }]
+        * typeの値対応 0:プレイ 1:キャラ背景 2:名前画像 3:ハリアイ画像(上半身のみ) 4:ハリアイ画像(全体) 5:キャラアイコン 6:NEUTRAL 7:FEVER 8:GREAT 9:GOOD 10:BAD 11:FEVERWIN 12:WIN 13:LOSE 14:OJAMA 15:DANCE
+        * sideはtypeが0の時のみ有効 1:1P 2:2P
+        * dstの複数time指定はtypeが1～5の時のみ有効
       * フォーマット説明1:https://web.archive.org/web/20150219203833/http://storyof.namidaame.com:80/yy_pce.htm
       * フォーマット説明2:https://web.archive.org/web/20140219123749/http://storyof.namidaame.com/yy_tec.htm
       * フォーマット説明3:https://web.archive.org/web/20090502223140/http://storyof.namidaame.com:80/yy_tec'.htm
-      * ビューア:http://sakukoba.ninja-x.jp/ponila/
-      * プレイ画面で用意して欲しいタイマー(挙動)としては上記フォーマット説明1の数値を用いて、01:「1P通常1」,06:「1P喜び1」,07:「1P喜び2」,08:「1P喜び3」,10:「1Pダメージ1」,15:「1P勝ち」,16:「1P負け」,17:「1P完全勝利」,01:「2P通常1」,06:「2P喜び1」,10:「2Pダメージ1」,15:「2P勝ち」,16:「2P負け」
-      * プレイ画面では基本的に01:「通常1」をループ
-      * 「通常1」の最中にノートの判定が出ればループの最後まで行った後に判定に応じて分岐
-      * 1Pは、ゲージMAXかつGREAT以上なら06:「1P喜び1」、ゲージMAX未満かつGREAT以上なら07:「1P喜び2」、GOODなら08:「1P喜び3」、BAD以下なら10:「1Pダメージ1」
-      * 2Pは、GOOD以上なら10:「2Pダメージ1」、BAD以下なら08:「2P喜び1」
-      * ノートの判定がほぼ常時されてる場合でも1回は01:「通常1」を挟む
-      * 1Pと2Pでループの時間が異なる場合があるのでそれぞれ独立して動作
-      * 曲終了後ゲージ残量に応じて、ゲージMAXクリア17:「1P完全勝利」,16:「2P負け」、クリア15:「1P勝ち」16:「2P負け」、クリア失敗15:「2P勝ち」16:「1P負け」で分岐
-      * #Charface #Charface2P(キャラハリアイ) #Selectcg(キャラアイコン) #00(キャラ名前) #01(キャラ背景)　はLR2のBGAの定義のようにスキン側から読めるようにして頂けると有り難いです。
+  * プレイ画面におけるリアルタイムでのノートチャート表示
+  * BARGRAPH版マイベスト/ターゲットEXスコアとの差分
 
 ## その他
 
