@@ -83,6 +83,9 @@ w,hをそれぞれ幅、高さの最大拡大率(%)として
     * 曲終了後からフェードアウトを開始するまでの時間指定
       * LR2スキン:#FINISHMARGIN,(時間ms)
       * JSONスキン:"finishmargin":(時間ms)
+    * ゲージの現在粒が明滅する演出
+      * LR2スキン:「#SRC_GROOVEGAUGE_EX,index,gr,x,y,w,h,div_x,div_y,cycle,timer,add_x,add_y,parts,animation_type,animation_range,animation_cycle」を用いてanimation_typeを3にし、表赤、表緑、裏赤、裏緑、EX表赤、EX表緑、EX裏赤、EX裏緑、発光表赤、発光表緑、発光EX表赤、発光EX表緑の順にsrc分割する。partsはゲージの粒数、animation_cycleは明滅の1周期の時間(ms)
+      * JSONスキン:"type":3、"cycle":(1周期の時間)とし、上記の順番で"nodes"を指定
     * ぽみゅキャラ(*.chp)
       * LR2スキン:
         * #DST_PM_CHARA_1P,x,y,w,h,color,offset,folderpath : プレイ用キャラ定義(判定連動) colorは1で1Pカラー、2で2Pカラーがあれば2Pカラーなければ1Pカラー
