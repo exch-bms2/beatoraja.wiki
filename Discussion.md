@@ -101,6 +101,10 @@ w,hをそれぞれ幅、高さの最大拡大率(%)として
       * フォーマット説明1:https://web.archive.org/web/20150219203833/http://storyof.namidaame.com:80/yy_pce.htm
       * フォーマット説明2:https://web.archive.org/web/20140219123749/http://storyof.namidaame.com/yy_tec.htm
       * フォーマット説明3:https://web.archive.org/web/20090502223140/http://storyof.namidaame.com:80/yy_tec'.htm
+      * ぽみゅキャラファイル内の新設定義
+        * 位置・サイズの定義番号で36進数を使用可能
+        * 「#SelectCG2P」追加
+        * 「#CharFaceUpperSize	x	y	w	h」「#CharFaceAllSize	x	y	w	h」を記述することでハリアイ絵の切り取り位置・サイズを指定可能(256×256、320×480より大きい解像度を使用したい場合用)
   * プレイ画面におけるリアルタイムでのノートチャート表示
   * BARGRAPH版マイベスト/ターゲットEXスコアとの差分
 
