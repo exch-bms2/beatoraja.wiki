@@ -106,6 +106,7 @@ w,hをそれぞれ幅、高さの最大拡大率(%)として
         * typeの値対応 0:プレイ 1:キャラ背景 2:名前画像 3:ハリアイ画像(上半身のみ) 4:ハリアイ画像(全体) 5:キャラアイコン 6:NEUTRAL 7:FEVER 8:GREAT 9:GOOD 10:BAD 11:FEVERWIN 12:WIN 13:LOSE 14:OJAMA 15:DANCE
         * sideはtypeが0の時のみ有効 1:1P 2:2P
         * dstの複数time指定はtypeが1～5の時のみ有効
+      * #CUSTOMFILEにおいて、ファイルパスに「*|識別文字|」とすることで同一フォルダをソースに1P、2P別々に定義可能(defaultスキン参照)
       * フォーマット説明1:https://web.archive.org/web/20150219203833/http://storyof.namidaame.com:80/yy_pce.htm
       * フォーマット説明2:https://web.archive.org/web/20140219123749/http://storyof.namidaame.com/yy_tec.htm
       * フォーマット説明3:https://web.archive.org/web/20090502223140/http://storyof.namidaame.com:80/yy_tec'.htm
