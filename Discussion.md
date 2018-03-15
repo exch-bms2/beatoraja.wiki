@@ -62,8 +62,8 @@
     - 現状の仕様のままでも、空白を入れて無理やりノーツの高さを揃えたうえで判定ラインを下げるというハックは可能ですが…
 * LR2との互換性
   * 判定カウント数値がPOORとMISSで別れており、空プアを出してもLR2スキンではPOORが増えないように見えるので、いい感じに見えるようにしたいです。（例えばLR2互換のPOOR値はPOOR+MISSとし、見逃しPOORのみの数値は別にするなど）
-* 9KEYS関連（超後回しで良いので宜しくお願い致します）←PMS勢で開発者を確保できませんか？ ←無理を言ってすみません。出来る限りこちらで書きたいと思いますので宜しくお願い致します。
-  * 0.5.3現在、実装済みPMS関連定義
+* 9KEYS関連
+  * 0.5.4現在、実装済みPMS関連定義
     * 3列判定
       * LR2スキン:NOWJUDGE NOWCOMBO 1P 2P 3Pがそれぞれ左から順に対応 NOWJUDGEではindex:6でゲージMAX時の虹色COOLの定義
     * TIMER
@@ -80,7 +80,6 @@
     * 見逃しBADの時ポップ君が落ちる演出
       * LR2スキン:#DST_NOTE2,(ノートが消える位置のy座標)
       * JSONスキン:"note":{dst2:(ノートが消える位置のy座標)}
-  * 0.5.4実装予定(masterには実装済み)
     * LN時キービームオフ
       * 透明な画像を用意し、VALUE_JUCGE_xxx(501～509)で設定
       * VALUE_JUCGE_xxxの値対応 0:判定無しor未設定 1:PG 2:E GR 3:L GR 4:E GD 5:L GD 6:E BD 7:L BD 8:LN時 9:欠番 10:E MS 11:L MS (E=EARLY L=LATE)
@@ -114,8 +113,11 @@ w,hをそれぞれ幅、高さの最大拡大率(%)として
         * 位置・サイズの定義番号で36進数を使用可能
         * 「#SelectCG2P」追加
         * 「#CharFaceUpperSize	x	y	w	h」「#CharFaceAllSize	x	y	w	h」を記述することでハリアイ絵の切り取り位置・サイズを指定可能(256×256、320×480より大きい解像度を使用したい場合用)
-  * プレイ画面におけるリアルタイムでのノートチャート表示
-  * BARGRAPH版マイベスト/ターゲットEXスコアとの差分
+  * 0.5.5実装予定(masterには実装済み)
+    * プレイ画面におけるリアルタイムでのノートチャート表示
+    * BARGRAPH版マイベスト/ターゲットEXスコアとの差分
+      * LR2スキン:NUMBER値参照版BARGRAPHを用いる「#SRC_BARGRAPH_REFNUMBER,(NULL),gr,x,y,w,h,div_x,div_y,cycle,timer,type,muki,min_value,max_value」
+      * JSONスキン:"graph"に"isRefNum":true,"min":(最小値),"max":(最大値)を追加で記述することでNUMBER値を参照可能
 
 ## その他
 
