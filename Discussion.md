@@ -53,6 +53,11 @@
     * 投票ログと数値イメージ https://docs.google.com/spreadsheets/d/e/2PACX-1vRH5i2t2nJ47chMpV3qel6TL-hzMAqZppqwWYzDVFXuTJEJTrm6LFEXiV5VQh3p1ScbLFyIn7vOn7hY/pubhtml
     * DEFEXRANK対応数値 VERYEASY 133 EASY（基準） 100 NORMAL 70 HARD 50 VERYHARD 33
     * VERYEASY VERYHARDは某本家様に参考にできる数値が無いので他のBMSプレーヤー本体を参考にしています
+
+### その他
+
+* 過去のLunatic Raveにあったオンライン対戦機能の復活
+
 ## スキン
 
 ### スキン仕様について
