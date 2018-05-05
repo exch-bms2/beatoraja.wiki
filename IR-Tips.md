@@ -1,4 +1,4 @@
-### IR 作成者向け Tips
+# IR 作成者向け Tips
 
 ## LNMODEについて
 * BMSModelに対してcontainsUndefinedLongNote()でLN MODE反映するかどうかを判断する
