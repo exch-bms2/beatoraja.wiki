@@ -5,6 +5,11 @@
   * containsUndefinedLongNote() == true  : BMSModelのgetLntypeでBMSModelに反映させたlntypeが取れるのでそれを設定
   * containsUndefinedLongNote() == false : LN MODE=0扱い(ユニークとして扱う)
 
+* コースのLNMODE
+  * コース内全楽曲(BMSModel)をチェック
+  * containsUndefinedLongNote() == true が1つでもあったら引数のlnmode
+  * 1つもなかったらLN MODE=0扱い
+
 ## コースの一意キーについて
 自分で作成しましょう。
 
