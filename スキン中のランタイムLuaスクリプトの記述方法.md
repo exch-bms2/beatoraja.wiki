@@ -129,6 +129,7 @@ local main_state = require("main_state")
     - 結果は `{ x = x, y = y, w = w, h = h, r = r, a = a }` 形式のテーブルです
 * `main_state.timer(id)`: タイマーID `id` の値（マイクロ秒単位）
     - タイマーがオフの場合に返ってくる値はJavaの `Long.MIN_VALUE` となりますが、これは `main_state.timer_off_value` （関数ではありません）で与えられています。つまり、タイマーがオンかどうかは返り値を `main_state.timer_off_value` と比較すればわかります。
+* `main_state.event_index(id)`: イベントID `id` の値（イベントの現在の状態を表すインデックス番号）(0.8.4以降)
 
 ### 特定の値を直接取得する関数
 
